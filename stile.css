@@ -395,7 +395,7 @@ h2 {
 .cella address { font-style: normal; }
 
 .piede {
-  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 32px;
   padding: 24px var(--margine); background: var(--inchiostro); color: #c5cbd0;
   font-size: 0.8125rem; font-stretch: 90%;
 }
@@ -602,7 +602,7 @@ h2 {
   .indice-nome { font-size: 1.25rem; }
   .indice-tavole { margin-bottom: 48px; }
   .legale { padding-top: 32px; }
-  .piede-legale { align-items: flex-start; }
+  .piede-legale { align-items: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
