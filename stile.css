@@ -545,7 +545,7 @@ h2 {
 
 .cella.larga { grid-column: 1 / -1; }
 .piede a { color: #fff; }
-.piede-legale { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.piede-legale { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
 .piede-nota { flex-basis: 100%; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.24); }
 
 /* Pagine dei lavori */
