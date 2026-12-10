@@ -19,7 +19,7 @@
 <meta name="theme-color" content="#eef0ef">
 <link rel="icon" href="favicon.svg?v=1210" type="image/svg+xml">
 <link rel="preload" href="font/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stile.css?v=1210b">
+<link rel="stylesheet" href="stile.css?v=1210c">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,7 +114,9 @@
 
   <section class="apertura foglio" aria-labelledby="titolo">
     <figure class="foglio-foto">
-      <img src="img/camino-onice-portoro.jpg" alt="Camino in Onice con cornice in Portoro in Onice, Portoro, lavoro di Euromarmisud a Macerata Campania" width="864" height="576" fetchpriority="high">
+      <a class="ingrandisci" href="img/camino-onice-portoro.jpg" data-nome="Camino in Onice con cornice in Portoro" data-pietra="Onice, Portoro" aria-label="Ingrandisci la foto: Camino in Onice con cornice in Portoro">
+        <img src="img/camino-onice-portoro.jpg" alt="Camino in Onice con cornice in Portoro in Onice, Portoro, lavoro di Euromarmisud a Macerata Campania" width="864" height="576" fetchpriority="high">
+      </a>
     </figure>
     <div class="cartiglio">
       <div class="cartiglio-riga duo">
@@ -141,59 +143,78 @@
     </div>
   </section>
 
-  <section class="pagina-tavole" aria-label="Altri lavori di questa pagina">
+  <section class="pagina-tavole" aria-labelledby="altri-titolo">
+    <h2 id="altri-titolo">Altri camini</h2>
     <ol class="tavole">
-      <li class="tav">
+      <li class="tav" id="camino-travertino-romano">
         <figure>
-          <img src="img/camino-travertino-romano.jpg" alt="Camino a massello in Travertino romano, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-travertino-romano.jpg" data-nome="Camino a massello" data-pietra="Travertino romano" aria-label="Ingrandisci la foto: Camino a massello">
+            <img src="img/camino-travertino-romano.jpg" alt="Camino a massello in Travertino romano, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino a massello</span><span class="tav-m">Travertino romano</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="camino-trani-rilievo">
         <figure>
-          <img src="img/camino-trani-rilievo.jpg" alt="Camino con motivi a rilievo in Trani, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-trani-rilievo.jpg" data-nome="Camino con motivi a rilievo" data-pietra="Trani" aria-label="Ingrandisci la foto: Camino con motivi a rilievo">
+            <img src="img/camino-trani-rilievo.jpg" alt="Camino con motivi a rilievo in Trani, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino con motivi a rilievo</span><span class="tav-m">Trani</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="camino-rosa-portogallo">
         <figure>
-          <img src="img/camino-rosa-portogallo.jpg" alt="Camino scolpito in Rosa Portogallo, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-rosa-portogallo.jpg" data-nome="Camino scolpito" data-pietra="Rosa Portogallo" aria-label="Ingrandisci la foto: Camino scolpito">
+            <img src="img/camino-rosa-portogallo.jpg" alt="Camino scolpito in Rosa Portogallo, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino scolpito</span><span class="tav-m">Rosa Portogallo</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="camino-bianco-statuario-dettaglio">
         <figure>
-          <img src="img/camino-bianco-statuario-dettaglio.jpg" alt="Camino, dettaglio della cornice in Bianco Statuario, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-bianco-statuario-dettaglio.jpg" data-nome="Camino, dettaglio della cornice" data-pietra="Bianco Statuario" aria-label="Ingrandisci la foto: Camino, dettaglio della cornice">
+            <img src="img/camino-bianco-statuario-dettaglio.jpg" alt="Camino, dettaglio della cornice in Bianco Statuario, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino, dettaglio della cornice</span><span class="tav-m">Bianco Statuario</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="camino-trani-travertino-persiano">
         <figure>
-          <img src="img/camino-trani-travertino-persiano.jpg" alt="Camino curvo con piano sagomato in Trani bocciardato, Travertino persiano, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-trani-travertino-persiano.jpg" data-nome="Camino curvo con piano sagomato" data-pietra="Trani bocciardato, Travertino persiano" aria-label="Ingrandisci la foto: Camino curvo con piano sagomato">
+            <img src="img/camino-trani-travertino-persiano.jpg" alt="Camino curvo con piano sagomato in Trani bocciardato, Travertino persiano, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino curvo con piano sagomato</span><span class="tav-m">Trani bocciardato, Travertino persiano</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="camino-giallo-siena-rosso-verona">
         <figure>
-          <img src="img/camino-giallo-siena-rosso-verona.jpg" alt="Camino in salotto in Giallo Siena, Rosso Verona, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-giallo-siena-rosso-verona.jpg" data-nome="Camino in salotto" data-pietra="Giallo Siena, Rosso Verona" aria-label="Ingrandisci la foto: Camino in salotto">
+            <img src="img/camino-giallo-siena-rosso-verona.jpg" alt="Camino in salotto in Giallo Siena, Rosso Verona, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino in salotto</span><span class="tav-m">Giallo Siena, Rosso Verona</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="camino-perlato-trani">
         <figure>
-          <img src="img/camino-perlato-trani.jpg" alt="Camino d&#x27;angolo in Perlato di Sicilia, Trani bocciardato, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-perlato-trani.jpg" data-nome="Camino d&#x27;angolo" data-pietra="Perlato di Sicilia, Trani bocciardato" aria-label="Ingrandisci la foto: Camino d&#x27;angolo">
+            <img src="img/camino-perlato-trani.jpg" alt="Camino d&#x27;angolo in Perlato di Sicilia, Trani bocciardato, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino d&#x27;angolo</span><span class="tav-m">Perlato di Sicilia, Trani bocciardato</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="camino-trani-rosa">
         <figure>
-          <img src="img/camino-trani-rosa.jpg" alt="Camino con panca in Trani bocciardato, Rosa, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-trani-rosa.jpg" data-nome="Camino con panca" data-pietra="Trani bocciardato, Rosa" aria-label="Ingrandisci la foto: Camino con panca">
+            <img src="img/camino-trani-rosa.jpg" alt="Camino con panca in Trani bocciardato, Rosa, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino con panca</span><span class="tav-m">Trani bocciardato, Rosa</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="camino-onice-portoro-angolo">
         <figure>
-          <img src="img/camino-onice-portoro-angolo.jpg" alt="Camino, angolo in Portoro in Onice, Portoro, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/camino-onice-portoro-angolo.jpg" data-nome="Camino, angolo in Portoro" data-pietra="Onice, Portoro" aria-label="Ingrandisci la foto: Camino, angolo in Portoro">
+            <img src="img/camino-onice-portoro-angolo.jpg" alt="Camino, angolo in Portoro in Onice, Portoro, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Camino, angolo in Portoro</span><span class="tav-m">Onice, Portoro</span></figcaption>
         </figure>
       </li>
@@ -209,7 +230,7 @@
   </section>
 
   <section class="altre" aria-labelledby="altre-titolo">
-    <h2 id="altre-titolo">Altri lavori</h2>
+    <h2 id="altre-titolo">Altri tipi di lavoro</h2>
     <ul class="indice-tavole">
       <li><a href="pavimenti-e-intarsi.html"><span class="indice-nome">Pavimenti in marmo</span><span class="indice-frase">Realizziamo pavimentazioni e intarsi con marmi di diversi colori e materiali.</span></a></li>
       <li><a href="scale-in-marmo.html"><span class="indice-nome">Scale in marmo</span><span class="indice-frase">Realizziamo scale utilizzando marmi di diversi colori e materiali.</span></a></li>
@@ -239,6 +260,6 @@
   <p class="piede-nota">Proposta di sito. Le voci segnate così: <span class="da-confermare">da confermare</span> vanno completate con l'azienda prima della pubblicazione.</p>
 </footer>
 
-<script src="tavole.js" defer></script>
+<script src="tavole.js?v=1210c" defer></script>
 </body>
 </html>

@@ -145,3 +145,47 @@
     });
   }
 })();
+
+
+/* Pagine dei lavori: la foto si ingrandisce al tocco. Senza JavaScript si apre il file della foto. */
+(function () {
+  var foto = Array.prototype.slice.call(document.querySelectorAll('a.ingrandisci'));
+  if (!foto.length || !window.HTMLDialogElement) return;
+  var d = document.createElement('dialog');
+  d.className = 'lente';
+  d.setAttribute('aria-label', 'Foto ingrandita');
+  d.innerHTML = '<button type="button" class="lente-chiudi" aria-label="Chiudi la foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>' +
+    '<img alt=""><div class="lente-piede"><button type="button" class="lente-passo" data-verso="-1" aria-label="Foto precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>' +
+    '<p aria-live="polite"><b></b><span></span></p>' +
+    '<button type="button" class="lente-passo" data-verso="1" aria-label="Foto successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>';
+  document.body.appendChild(d);
+  var img = d.querySelector('img'), nome = d.querySelector('b'), pietra = d.querySelector('span'), qui = 0, x0 = null;
+  function mostra(i) {
+    qui = (i + foto.length) % foto.length;
+    var a = foto[qui];
+    img.src = a.getAttribute('href');
+    img.alt = a.querySelector('img').alt;
+    nome.textContent = a.dataset.nome;
+    pietra.textContent = a.dataset.pietra;
+  }
+  foto.forEach(function (a, i) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault(); mostra(i); d.showModal(); document.documentElement.classList.add('lente-aperta');
+    });
+  });
+  d.querySelector('.lente-chiudi').addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+  d.addEventListener('close', function () { document.documentElement.classList.remove('lente-aperta'); foto[qui].focus(); });
+  d.querySelectorAll('.lente-passo').forEach(function (b) { b.addEventListener('click', function () { mostra(qui + Number(b.dataset.verso)); }); });
+  d.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') mostra(qui - 1);
+    if (e.key === 'ArrowRight') mostra(qui + 1);
+  });
+  d.addEventListener('touchstart', function (e) { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  d.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 48) mostra(qui + (dx < 0 ? 1 : -1));
+  });
+})();

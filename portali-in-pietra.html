@@ -19,7 +19,7 @@
 <meta name="theme-color" content="#eef0ef">
 <link rel="icon" href="favicon.svg?v=1210" type="image/svg+xml">
 <link rel="preload" href="font/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stile.css?v=1210b">
+<link rel="stylesheet" href="stile.css?v=1210c">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,7 +114,9 @@
 
   <section class="apertura foglio" aria-labelledby="titolo">
     <figure class="foglio-foto">
-      <img src="img/portale-trani.jpg" alt="Portale con architrave a sbalzo in Trani classico bocciardato e picconato, lavoro di Euromarmisud a Macerata Campania" width="576" height="864" fetchpriority="high">
+      <a class="ingrandisci" href="img/portale-trani.jpg" data-nome="Portale con architrave a sbalzo" data-pietra="Trani classico bocciardato e picconato" aria-label="Ingrandisci la foto: Portale con architrave a sbalzo">
+        <img src="img/portale-trani.jpg" alt="Portale con architrave a sbalzo in Trani classico bocciardato e picconato, lavoro di Euromarmisud a Macerata Campania" width="576" height="864" fetchpriority="high">
+      </a>
     </figure>
     <div class="cartiglio">
       <div class="cartiglio-riga duo">
@@ -139,10 +141,13 @@
     <div class="scheda-testo">
       <p>Lavoriamo il Trani classico per la realizzazione di portali bocciardati e picconati, anche con architrave a sbalzo.</p>
     </div>
+    <h2 class="sola-titolo">Un altro portale</h2>
     <ul class="tavole sola">
-      <li class="tav">
+      <li class="tav" id="portale-trani-cantiere">
         <figure>
-          <img src="img/portale-trani-cantiere.jpg" alt="Portale in cantiere in Trani classico bocciardato e picconato, lavoro di Euromarmisud in provincia di Caserta" width="576" height="864" loading="lazy" class="intera">
+          <a class="ingrandisci" href="img/portale-trani-cantiere.jpg" data-nome="Portale in cantiere" data-pietra="Trani classico bocciardato e picconato" aria-label="Ingrandisci la foto: Portale in cantiere">
+            <img src="img/portale-trani-cantiere.jpg" alt="Portale in cantiere in Trani classico bocciardato e picconato, lavoro di Euromarmisud in provincia di Caserta" width="576" height="864" loading="lazy" class="intera">
+          </a>
           <figcaption><span class="tav-t">Portale in cantiere</span><span class="tav-m">Trani classico bocciardato e picconato</span></figcaption>
         </figure>
       </li>
@@ -159,7 +164,7 @@
   </section>
 
   <section class="altre" aria-labelledby="altre-titolo">
-    <h2 id="altre-titolo">Altri lavori</h2>
+    <h2 id="altre-titolo">Altri tipi di lavoro</h2>
     <ul class="indice-tavole">
       <li><a href="camini-in-marmo.html"><span class="indice-nome">Camini in marmo</span><span class="indice-frase">Realizziamo camini in diversi marmi e materiali, anche con combinazioni di pietre differenti.</span></a></li>
       <li><a href="pavimenti-e-intarsi.html"><span class="indice-nome">Pavimenti in marmo</span><span class="indice-frase">Realizziamo pavimentazioni e intarsi con marmi di diversi colori e materiali.</span></a></li>
@@ -189,6 +194,6 @@
   <p class="piede-nota">Proposta di sito. Le voci segnate così: <span class="da-confermare">da confermare</span> vanno completate con l'azienda prima della pubblicazione.</p>
 </footer>
 
-<script src="tavole.js" defer></script>
+<script src="tavole.js?v=1210c" defer></script>
 </body>
 </html>

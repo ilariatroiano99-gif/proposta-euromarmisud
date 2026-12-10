@@ -19,7 +19,7 @@
 <meta name="theme-color" content="#eef0ef">
 <link rel="icon" href="favicon.svg?v=1210" type="image/svg+xml">
 <link rel="preload" href="font/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stile.css?v=1210b">
+<link rel="stylesheet" href="stile.css?v=1210c">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,7 +114,9 @@
 
   <section class="apertura foglio" aria-labelledby="titolo">
     <figure class="foglio-foto">
-      <img src="img/cappella-travertino-romano.jpg" alt="Cappella gentilizia in Travertino romano, lavoro di Euromarmisud a Macerata Campania" width="576" height="864" fetchpriority="high">
+      <a class="ingrandisci" href="img/cappella-travertino-romano.jpg" data-nome="Cappella gentilizia" data-pietra="Travertino romano" aria-label="Ingrandisci la foto: Cappella gentilizia">
+        <img src="img/cappella-travertino-romano.jpg" alt="Cappella gentilizia in Travertino romano, lavoro di Euromarmisud a Macerata Campania" width="576" height="864" fetchpriority="high">
+      </a>
     </figure>
     <div class="cartiglio">
       <div class="cartiglio-riga duo">
@@ -141,17 +143,22 @@
     </div>
   </section>
 
-  <section class="pagina-tavole" aria-label="Altri lavori di questa pagina">
+  <section class="pagina-tavole" aria-labelledby="altri-titolo">
+    <h2 id="altri-titolo">Altre cappelle</h2>
     <ol class="tavole poche verticali">
-      <li class="tav">
+      <li class="tav" id="cappella-travertino-romano-2">
         <figure>
-          <img src="img/cappella-travertino-romano-2.jpg" alt="Cappella gentilizia, vista di scorcio in Travertino romano, lavoro di Euromarmisud in provincia di Caserta" width="576" height="864" loading="lazy" class="intera">
+          <a class="ingrandisci" href="img/cappella-travertino-romano-2.jpg" data-nome="Cappella gentilizia, vista di scorcio" data-pietra="Travertino romano" aria-label="Ingrandisci la foto: Cappella gentilizia, vista di scorcio">
+            <img src="img/cappella-travertino-romano-2.jpg" alt="Cappella gentilizia, vista di scorcio in Travertino romano, lavoro di Euromarmisud in provincia di Caserta" width="576" height="864" loading="lazy" class="intera">
+          </a>
           <figcaption><span class="tav-t">Cappella gentilizia, vista di scorcio</span><span class="tav-m">Travertino romano</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="cappella-trani-frontone">
         <figure>
-          <img src="img/cappella-trani-frontone.jpg" alt="Cappella, il frontone in Trani classico a vari spessori, lavoro di Euromarmisud in provincia di Caserta" width="576" height="528" loading="lazy">
+          <a class="ingrandisci" href="img/cappella-trani-frontone.jpg" data-nome="Cappella, il frontone" data-pietra="Trani classico a vari spessori" aria-label="Ingrandisci la foto: Cappella, il frontone">
+            <img src="img/cappella-trani-frontone.jpg" alt="Cappella, il frontone in Trani classico a vari spessori, lavoro di Euromarmisud in provincia di Caserta" width="576" height="528" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Cappella, il frontone</span><span class="tav-m">Trani classico a vari spessori</span></figcaption>
         </figure>
       </li>
@@ -167,7 +174,7 @@
   </section>
 
   <section class="altre" aria-labelledby="altre-titolo">
-    <h2 id="altre-titolo">Altri lavori</h2>
+    <h2 id="altre-titolo">Altri tipi di lavoro</h2>
     <ul class="indice-tavole">
       <li><a href="camini-in-marmo.html"><span class="indice-nome">Camini in marmo</span><span class="indice-frase">Realizziamo camini in diversi marmi e materiali, anche con combinazioni di pietre differenti.</span></a></li>
       <li><a href="pavimenti-e-intarsi.html"><span class="indice-nome">Pavimenti in marmo</span><span class="indice-frase">Realizziamo pavimentazioni e intarsi con marmi di diversi colori e materiali.</span></a></li>
@@ -197,6 +204,6 @@
   <p class="piede-nota">Proposta di sito. Le voci segnate così: <span class="da-confermare">da confermare</span> vanno completate con l'azienda prima della pubblicazione.</p>
 </footer>
 
-<script src="tavole.js" defer></script>
+<script src="tavole.js?v=1210c" defer></script>
 </body>
 </html>

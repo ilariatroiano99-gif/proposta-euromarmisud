@@ -19,7 +19,7 @@
 <meta name="theme-color" content="#eef0ef">
 <link rel="icon" href="favicon.svg?v=1210" type="image/svg+xml">
 <link rel="preload" href="font/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stile.css?v=1210b">
+<link rel="stylesheet" href="stile.css?v=1210c">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,7 +114,9 @@
 
   <section class="apertura foglio" aria-labelledby="titolo">
     <figure class="foglio-foto">
-      <img src="img/scala-calacatta.jpg" alt="Scala con bordatura a cornice in Calacatta macchia oro, lavoro di Euromarmisud a Macerata Campania" width="864" height="576" fetchpriority="high">
+      <a class="ingrandisci" href="img/scala-calacatta.jpg" data-nome="Scala con bordatura a cornice" data-pietra="Calacatta macchia oro" aria-label="Ingrandisci la foto: Scala con bordatura a cornice">
+        <img src="img/scala-calacatta.jpg" alt="Scala con bordatura a cornice in Calacatta macchia oro, lavoro di Euromarmisud a Macerata Campania" width="864" height="576" fetchpriority="high">
+      </a>
     </figure>
     <div class="cartiglio">
       <div class="cartiglio-riga duo">
@@ -141,17 +143,22 @@
     </div>
   </section>
 
-  <section class="pagina-tavole" aria-label="Altri lavori di questa pagina">
+  <section class="pagina-tavole" aria-labelledby="altri-titolo">
+    <h2 id="altri-titolo">Altre scale</h2>
     <ol class="tavole poche">
-      <li class="tav">
+      <li class="tav" id="scala-rosso-verona-nero-africa">
         <figure>
-          <img src="img/scala-rosso-verona-nero-africa.jpg" alt="Scala e ingresso a fasce in Rosso Verona, Giallo Siena, Nero Africa, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/scala-rosso-verona-nero-africa.jpg" data-nome="Scala e ingresso a fasce" data-pietra="Rosso Verona, Giallo Siena, Nero Africa" aria-label="Ingrandisci la foto: Scala e ingresso a fasce">
+            <img src="img/scala-rosso-verona-nero-africa.jpg" alt="Scala e ingresso a fasce in Rosso Verona, Giallo Siena, Nero Africa, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Scala e ingresso a fasce</span><span class="tav-m">Rosso Verona, Giallo Siena, Nero Africa</span></figcaption>
         </figure>
       </li>
-      <li class="tav">
+      <li class="tav" id="scala-trani">
         <figure>
-          <img src="img/scala-trani.jpg" alt="Scala esterna curva in Trani classico, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          <a class="ingrandisci" href="img/scala-trani.jpg" data-nome="Scala esterna curva" data-pietra="Trani classico" aria-label="Ingrandisci la foto: Scala esterna curva">
+            <img src="img/scala-trani.jpg" alt="Scala esterna curva in Trani classico, lavoro di Euromarmisud in provincia di Caserta" width="864" height="576" loading="lazy">
+          </a>
           <figcaption><span class="tav-t">Scala esterna curva</span><span class="tav-m">Trani classico</span></figcaption>
         </figure>
       </li>
@@ -167,7 +174,7 @@
   </section>
 
   <section class="altre" aria-labelledby="altre-titolo">
-    <h2 id="altre-titolo">Altri lavori</h2>
+    <h2 id="altre-titolo">Altri tipi di lavoro</h2>
     <ul class="indice-tavole">
       <li><a href="camini-in-marmo.html"><span class="indice-nome">Camini in marmo</span><span class="indice-frase">Realizziamo camini in diversi marmi e materiali, anche con combinazioni di pietre differenti.</span></a></li>
       <li><a href="pavimenti-e-intarsi.html"><span class="indice-nome">Pavimenti in marmo</span><span class="indice-frase">Realizziamo pavimentazioni e intarsi con marmi di diversi colori e materiali.</span></a></li>
@@ -197,6 +204,6 @@
   <p class="piede-nota">Proposta di sito. Le voci segnate così: <span class="da-confermare">da confermare</span> vanno completate con l'azienda prima della pubblicazione.</p>
 </footer>
 
-<script src="tavole.js" defer></script>
+<script src="tavole.js?v=1210c" defer></script>
 </body>
 </html>
