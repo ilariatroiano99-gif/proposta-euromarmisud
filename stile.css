@@ -27,7 +27,7 @@
   --linea-forte: rgba(21, 25, 28, 0.72);
   --griglia: rgba(29, 79, 158, 0.07);
   --margine: 32px;
-  --ritmo: 128px;
+  --ritmo: 96px;
   color-scheme: light;
 }
 
@@ -422,7 +422,7 @@ h2 {
 
 /* Telefono */
 @media (max-width: 720px) {
-  :root { --margine: 16px; --ritmo: 80px; }
+  :root { --margine: 16px; --ritmo: 64px; }
   body { font-size: 1rem; }
   .testata { gap: 16px; height: 56px; }
   .testata-tel { order: 0; margin-left: auto; padding: 8px; min-height: 40px; display: flex; align-items: center; font-size: 0.875rem; }
@@ -711,7 +711,7 @@ li + li > .lastra { border-top-width: 0; }
 /* Lavori oltre le abitazioni */
 .progetti-elenco { margin: 0; border-top: 1px solid var(--linea-forte); }
 .progetti-elenco div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--linea); }
-.progetti-elenco dt { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--azul); padding-top: 4px; }
+.progetti-elenco dt { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--azul); padding-top: 8px; }
 .progetti-elenco dd { margin: 0; font-weight: 500; }
 
 @media (max-width: 1100px) {
@@ -722,7 +722,7 @@ li + li > .lastra { border-top-width: 0; }
   .pila { width: 52%; }
   .nastro .tav img { height: 200px; }
   .nastro-comandi { margin-top: 8px; }
-  .progetti-elenco div { grid-template-columns: 1fr; gap: 4px; }
+  .progetti-elenco div { grid-template-columns: 1fr; gap: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { .lastra, .lastra-nome::before { transition: none; } }
 .nastro .tav img, .nastro .tav.alta img { aspect-ratio: 4 / 3; object-position: center 40%; }
@@ -745,8 +745,8 @@ li + li > .lastra { border-top-width: 0; }
 /* Telefono: nomi delle lastre dentro lo schermo */
 @media (max-width: 720px) {
   .pila { width: 46%; }
-  .lastra-nome { font-size: 0.6875rem; letter-spacing: 0.04em; gap: 4px; left: calc(100% + 4px); }
-  .lastra-nome::before { width: 12px; }
+  .lastra-nome { font-size: 0.6875rem; letter-spacing: 0.04em; gap: 8px; left: calc(100% + 8px); }
+  .lastra-nome::before { width: 8px; }
   .lastra:hover .lastra-nome::before, .lastra[aria-pressed="true"] .lastra-nome::before { width: 16px; }
   .lastra:hover, .lastra:focus-visible, .lastra[aria-pressed="true"] { transform: translateX(8px); }
   .marchio-foglio { padding: 32px; }
@@ -768,3 +768,135 @@ li + li > .lastra { border-top-width: 0; }
 .bottega-marchio .marchio-foglio { aspect-ratio: auto; padding: 32px; }
 .bottega-marchio .marchio-foglio::before, .bottega-marchio .marchio-foglio::after { display: none; }
 .bottega-marchio img.marchio-grande { width: min(100%, 320px); height: auto; aspect-ratio: 1; object-fit: contain; border: 0; padding: 0; background: none; }
+
+/* ---- Spazi, 10/12/2026: passi di 8. Tra sezioni 96 (64 da telefono), titolo-testo 24, testo-blocco 32 ---- */
+.lavori .lavori-testa { align-items: start; }
+.lavori .lavori-testa { margin-bottom: 40px; }
+.bottega-storia h2 { margin-bottom: 8px; }
+.bottega-mano { align-self: start; }
+.macchine { padding-top: 24px; border-top: 1px solid var(--linea-forte); margin-top: 8px; max-width: 62ch; }
+.macchine h3 { font-size: 1.5rem; font-stretch: 112%; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 8px; }
+.macchine p { color: var(--inchiostro-2); }
+.contatti { gap: 32px 48px; }
+.cartiglio-blu { margin-top: 8px; }
+
+/* Pagine dei lavori */
+.scheda { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; }
+.scheda-testo { position: sticky; top: 96px; }
+.scheda .distinta { margin: 0; padding: 0; border: 0; }
+.scheda .distinta table { margin: 0; }
+.scheda .distinta th, .scheda .distinta td { padding: 8px 16px; }
+.scheda.una { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: auto 1fr; gap: 32px 48px; }
+.scheda.una .scheda-testo { position: static; grid-column: 1; }
+.scheda.una .distinta { grid-column: 1; }
+.scheda.una .tavole.sola { grid-column: 2; grid-row: 1 / span 2; display: block; }
+.scheda.una .tavole.sola img { height: auto; }
+
+.legale-testo li + li { margin-top: 16px; }
+
+@media (max-width: 1100px) {
+  .marchio span { display: none; }
+  .testata-tel { white-space: nowrap; }
+  .cartiglio-azioni { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+  .bottega-mano { grid-column: 1 / span 8; }
+  .scheda, .scheda.una { grid-template-columns: 1fr; gap: 32px; }
+  .scheda-testo { position: static; }
+  .scheda.una .tavole.sola { grid-column: 1; grid-row: auto; width: min(100%, 480px); }
+  .cartiglio-blu .cella { padding: 24px 16px; }
+  .cartiglio-blu .cella:not(.telefono) dd { font-size: 0.9375rem; font-stretch: 88%; }
+}
+
+@media (max-width: 720px) {
+  .tavola-grande { padding: 16px; }
+  .cartiglio-azioni { grid-auto-flow: row; grid-template-columns: 1fr; }
+  .lavori .lavori-testa { gap: 32px; margin-bottom: 32px; }
+  .lavori-titoli h2 { margin-bottom: 16px; }
+  .bottega { gap: 32px; }
+  .bottega-storia, .preventivo-testa { gap: 16px; }
+  .bottega-mano { grid-column: 1; }
+  .bottega-marchio .marchio-foglio { padding: 24px; }
+  .bottega-marchio img.marchio-grande { width: min(100%, 240px); }
+  .domande { gap: 24px; }
+  .preventivo { gap: 24px; }
+  .altre h2 { margin-bottom: 24px; }
+  .contatti { gap: 16px; }
+  .cartiglio-blu { margin-top: 16px; }
+  .cartiglio-blu .cella { padding: 16px; }
+  .cartiglio-blu .cella:not(.telefono) dd { font-size: inherit; font-stretch: inherit; }
+  .foglio-foto { padding: 16px; }
+  .foglio-foto img { height: auto; min-height: 0; max-height: 72svh; }
+  .scheda .distinta th, .scheda .distinta td { padding: 8px; }
+  .scheda .distinta th { font-size: 0.75rem; }
+  .pagina-tavole { padding-top: 32px; }
+  .pagina-tavole .tavole { gap: 24px; }
+  .legale { gap: 32px; }
+  .piede { gap: 16px; }
+}
+.scheda.una { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
+.scheda.una .tavole.sola img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; }
+@media (max-width: 1100px) { .scheda.una { grid-template-columns: 1fr; } }
+@media (max-width: 720px) { .nastro { margin-bottom: -24px; } }
+
+/* ---- Regole UX, 10/12/2026: tutto in multipli di 8, tasti da 48, scritte da 13px in su ---- */
+.nastro-freccia { padding: 0; }
+.testata-tel { display: flex; align-items: center; min-height: 48px; padding: 0 16px; }
+.marchio { min-height: 48px; }
+.testata nav a { display: flex; align-items: center; min-height: 48px; padding: 0; }
+.cella dt { margin-bottom: 0; }
+.cella:not(.telefono) dd a, .cellulare a, .percorso a, .piede > a, .preventivo-alt a { display: inline-block; padding: 8px 0; }
+.cella:not(.telefono) dd address, .cella:not(.telefono) dd:not(:has(a)) { padding-top: 8px; }
+.cella dd:has(> address) { padding-top: 0 !important; }
+.cella.telefono dd { margin-top: 8px; gap: 8px; }
+.percorso { margin-top: 16px; }
+.percorso li { display: flex; align-items: center; }
+.apertura.foglio { margin-top: 8px; }
+.cartiglio-dati b, .tav-n, .bottega-mano .tav-n, .campo label, .cella dt, .distinta th, .lastra-nome { font-size: 0.8125rem; }
+.cartiglio-riga span, .tavola-grande figcaption, .tav-t, .tav-m, .piede { font-size: 0.875rem; }
+.legale-testo p, .legale-testo li { max-width: 64ch; }
+@media (max-width: 720px) {
+  .testata { height: 64px; }
+  .testata nav { top: 64px; }
+  .testata-tel { padding: 0 8px; }
+  .menu-bottone { min-height: 48px; padding: 0 16px; }
+  .testata nav a { padding: 0 16px; }
+  .lastra-nome { font-size: 0.8125rem; letter-spacing: 0; }
+  .scheda .distinta th { font-size: 0.8125rem; }
+}
+
+/* ---- Chiarezza, 10/12/2026: frecce al posto delle lineette, niente sigle ne' tabelle ---- */
+.bottone::after, .indice-tavole a::after { width: 24px; height: 24px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M3 12h17M13 5l7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M3 12h17M13 5l7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat; }
+.indice-tavole a::after { background: var(--azul); }
+.bottone:hover::after, .indice-tavole a:hover::after { transform: translateX(8px); }
+.tav figcaption, .bottega-mano figcaption { grid-template-columns: 1fr; padding: 16px 8px 8px; line-height: 1.5; }
+.bottega-mano figcaption { padding: 0; }
+.tav-t { font-size: 1rem; }
+.indice-tavole a { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) 48px; }
+.scheda, .scheda.una { display: block; }
+.scheda-testo, .scheda.una .scheda-testo { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 64px; }
+.scheda-testo p:only-child { grid-column: 1 / -1; }
+.pagina-tavole { padding-top: 48px; }
+.pagina-tavole .tavole { grid-auto-rows: auto; }
+.pagina-tavole .tav img { flex: none; height: auto; aspect-ratio: 3 / 2; }
+.pagina-tavole .tav.mezza { grid-column: span 6; }
+.pagina-tavole .tavole.poche { grid-auto-rows: auto; }
+.pagina-tavole .tavole.verticali img, .pagina-tavole .tavole.verticali img.intera { aspect-ratio: 1; object-fit: cover; object-position: 50% 40%; }
+.scheda.una { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto; gap: 64px; align-items: center; }
+.scheda.una .tavole.sola { grid-column: 1; grid-row: 1; }
+.scheda.una .scheda-testo { grid-column: 2; grid-row: 1; grid-template-columns: 1fr; font-size: 1.5rem; line-height: 1.5; }
+@media (max-width: 1100px) {
+  .pagina-tavole .tavole:not(.poche) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pagina-tavole .tav, .pagina-tavole .tav.mezza { grid-column: span 1; }
+  .indice-tavole a { grid-template-columns: minmax(0, 1fr) 24px; gap: 8px 24px; }
+  .indice-tavole a::after { grid-column: 2; grid-row: 1; }
+  .indice-frase { grid-column: 1; }
+  .scheda.una { gap: 32px; }
+}
+@media (min-width: 721px) and (max-width: 1100px) {
+  .pagina-tavole .tavole:not(.poche) .tav:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 720px) {
+  .scheda-testo, .scheda.una .scheda-testo { grid-template-columns: 1fr; gap: 16px; font-size: 1.0625rem; }
+  .scheda.una { grid-template-columns: 1fr; }
+  .scheda.una .scheda-testo, .scheda.una .tavole.sola { grid-column: 1; grid-row: auto; }
+  .pagina-tavole .tavole, .pagina-tavole .tavole:not(.poche) { grid-template-columns: 1fr; }
+}
